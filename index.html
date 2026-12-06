@@ -3,47 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nahem Seguias — AI & Blockchain Engineer</title>
-    <meta name="description" content="AI & Blockchain Engineer in Madrid with 15+ years of experience. I build products with AI, develop and audit smart contracts across Cosmos, Ethereum, and Solana, and deploy private self-hosted LLMs.">
+    <title>Nahem Seguias — Forward Deployed Engineer</title>
+    <meta name="description" content="Engineer with 15+ years across production networks for a stock exchange (SIX) and a high-frequency trading firm (Jump Trading), then blockchain and AI. I build AI agents on the OpenAI, Anthropic and Gemini APIs, and run private AI on open-weight models for data that has to stay in-house.">
     <meta name="author" content="Nahem Seguias">
     <link rel="canonical" href="https://cv.nahem.io/">
     <meta property="og:type" content="profile">
-    <meta property="og:title" content="Nahem Seguias | AI & Blockchain Engineer">
-    <meta property="og:description" content="AI & Blockchain Engineer in Madrid. AI-powered product engineering, smart contract development and auditing, private LLM deployment, and hardware.">
+    <meta property="og:title" content="Nahem Seguias | Forward Deployed Engineer">
+    <meta property="og:description" content="Engineer with 15+ years across production networks for a stock exchange (SIX) and a high-frequency trading firm (Jump Trading), then blockchain and AI.">
     <meta property="og:url" content="https://cv.nahem.io/">
     <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="Nahem Seguias | AI & Blockchain Engineer">
-    <meta name="twitter:description" content="AI & Blockchain Engineer in Madrid. AI-powered product engineering, smart contract development and auditing, private LLM deployment, and hardware.">
+    <meta name="twitter:title" content="Nahem Seguias | Forward Deployed Engineer">
+    <meta name="twitter:description" content="Engineer with 15+ years across production networks for a stock exchange (SIX) and a high-frequency trading firm (Jump Trading), then blockchain and AI.">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#9889;</text></svg>">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Nahem Seguias",
-      "jobTitle": "AI & Blockchain Engineer",
-      "description": "AI & Blockchain Engineer with 15+ years of experience across AI, high-frequency trading, stock exchanges, telecom, and blockchains. Builds products with AI, develops and audits smart contracts, and deploys private LLMs.",
+      "jobTitle": "Forward Deployed Engineer",
+      "description": "Engineer with 15+ years across production networks for a stock exchange (SIX) and a high-frequency trading firm (Jump Trading), then blockchain and AI. I build AI agents on the OpenAI, Anthropic and Gemini APIs, and run private AI on open-weight models for data that has to stay in-house. I scope the problem with stakeholders, build it, deploy it and hand it over with documentation.",
       "email": "mailto:nahemseguias@gmail.com",
       "telephone": "+34665780125",
       "url": "https://cv.nahem.io/",
       "address": { "@type": "PostalAddress", "addressLocality": "Madrid", "addressCountry": "ES" },
       "sameAs": [
-        "https://github.com/nseguias",
-        "https://linkedin.com/in/nseguias"
+        "https://nahem.io",
+        "https://linkedin.com/in/nseguias",
+        "https://github.com/nseguias"
       ],
       "knowsAbout": [
-        "Agentic AI Engineering", "Multi-Agent Orchestration", "Model Context Protocol (MCP)",
-        "AI Evals", "Private LLM Deployment", "AI Adoption Consulting",
-        "Smart Contract Development", "Smart Contract Auditing",
-        "Rust", "Solidity", "TypeScript", "Python",
-        "Ethereum", "Solana", "Bitcoin", "Cosmos",
-        "DeFi", "Real-World Asset Tokenization", "Hardware Wallets"
+        "AI agents", "Multi-agent orchestration", "MCP", "Tool calling", "RAG", "Evals", "Prompt engineering",
+        "OpenAI", "Anthropic Claude", "Google Gemini", "vLLM", "llama.cpp", "Ollama", "MLX", "LangChain",
+        "Rust", "Python", "TypeScript", "Bash", "Solidity",
+        "Google Cloud (Cloud Run)", "Docker", "Kubernetes", "Linux", "CI/CD", "PostgreSQL", "MariaDB",
+        "Next.js", "React", "React Native", "Node.js", "Hono",
+        "Network design and operations", "Low-latency networks",
+        "Bitcoin", "Ethereum", "CosmWasm", "Solana", "Smart contracts", "DeFi", "Real-world asset tokenization"
       ],
-      "knowsLanguage": ["English", "Spanish"],
+      "knowsLanguage": ["Spanish", "English"],
       "alumniOf": [
-        { "@type": "EducationalOrganization", "name": "Universidad Catolica Andres Bello" },
-        { "@type": "EducationalOrganization", "name": "Madrid Stock Exchange (BME Institute)" }
-      ],
-      "worksFor": { "@type": "Organization", "name": "Freelance / Independent" }
+        { "@type": "EducationalOrganization", "name": "Instituto BME" },
+        { "@type": "EducationalOrganization", "name": "Universidad Católica Andrés Bello (UCAB)" },
+        { "@type": "EducationalOrganization", "name": "360 GSP College" }
+      ]
     }
     </script>
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/intel-one-mono@5/index.min.css">
@@ -99,108 +101,63 @@
         .nav-links a:hover { color: var(--green); }
 
         .section { max-width: 820px; margin: 0 auto; padding: 1.8rem 2rem; }
-        .hero { padding-top: 6.5rem; padding-bottom: 1.6rem; }
-        .prompt { color: var(--green); font-size: 0.85rem; margin-bottom: 1.1rem; opacity: 0.85; }
+        .hero { padding-top: 6.5rem; padding-bottom: 0.6rem; }
+        /* ponytail: the "$ " is decoration only, so parsers read plain headings */
+        h2 { color: var(--green); font-size: 0.95rem; font-weight: 500; margin-bottom: 1.1rem; }
+        h2::before { content: '$ '; opacity: 0.6; }
 
         h1 { color: var(--white); font-size: 2.3rem; font-weight: 700; letter-spacing: -0.02em; margin-bottom: 0.2rem; }
-        .role { color: var(--green); font-size: 1rem; font-weight: 400; margin-bottom: 1.2rem; }
-        .bio { color: var(--text); font-size: 0.92rem; margin-bottom: 1rem; max-width: 620px; }
-        .bio b { color: var(--white); font-weight: 500; }
-        .hero-links { display: flex; flex-wrap: wrap; gap: 0.7rem 1.6rem; font-size: 0.88rem; margin-top: 1.4rem; }
-        .hero-links a, .hero-links span {
-            color: var(--green); border-bottom: 1px dashed var(--green); padding-bottom: 2px;
-        }
+        .role { color: var(--green); font-size: 1rem; font-weight: 400; margin-bottom: 1rem; }
+        .meta { color: var(--text-dim); font-size: 0.85rem; }
+        .hero-links { display: flex; flex-wrap: wrap; gap: 0.7rem 1.6rem; font-size: 0.88rem; margin-top: 1rem; }
+        .hero-links a { color: var(--green); border-bottom: 1px dashed var(--green); padding-bottom: 2px; }
         .hero-links a:hover { color: var(--cyan); border-color: var(--cyan); }
+        .summary { font-size: 0.92rem; max-width: 680px; }
 
-        .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
-        .stat {
-            padding: 0.65rem 0.4rem; text-align: center; white-space: nowrap;
-            background: var(--bg-card); border: 1px solid var(--border); border-radius: 6px;
-            transition: all 0.3s;
-        }
-        .stat:hover { border-color: var(--green); background: var(--bg-card-hover); box-shadow: 0 0 15px rgba(0,255,65,0.05); }
-        .stat b { color: var(--green); font-size: 1.15rem; font-weight: 700; margin-right: 6px; }
-        .stat span { color: var(--text-dim); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.05em; }
-
-        .stack-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem; }
-        .stack-group h3 { color: var(--text-dim); font-size: 0.8rem; font-weight: 400; margin-bottom: 0.7rem; }
-        .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-        .tag {
-            padding: 0.28rem 0.65rem; border: 1px solid var(--border); border-radius: 4px;
-            font-size: 0.8rem; color: var(--text); background: var(--bg-card); transition: all 0.2s;
-        }
-        .tag:hover { border-color: var(--green); color: var(--green); }
-        .tag.sm { font-size: 0.7rem; padding: 0.18rem 0.5rem; color: var(--text-dim); }
-
-        .pillars { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.2rem; }
-        .pillar {
-            background: var(--bg-card); border: 1px solid var(--border); border-radius: 6px;
-            padding: 1.1rem 1.2rem; transition: all 0.3s;
-        }
-        .pillar:hover { border-color: var(--green); background: var(--bg-card-hover); box-shadow: 0 0 15px rgba(0,255,65,0.05); }
-        .pillar h3 { color: var(--green); font-size: 0.95rem; font-weight: 500; margin-bottom: 0.4rem; }
-        .pillar p { font-size: 0.83rem; color: var(--text); }
-
-        .timeline { position: relative; }
-        .timeline-item {
-            position: relative; margin-bottom: 1.4rem;
+        .card {
             background: var(--bg-card); border: 1px solid var(--border); border-radius: 6px;
             padding: 1rem 1.2rem; transition: all 0.3s;
         }
-        .timeline-item:hover {
-            border-color: var(--green); background: var(--bg-card-hover);
-            box-shadow: 0 0 15px rgba(0,255,65,0.05);
-        }
-        .timeline-item:last-child { margin-bottom: 0; }
-        .timeline-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; }
-        .timeline-header h3 { color: var(--white); font-size: 1rem; font-weight: 500; }
-        .timeline-date { color: var(--text-dim); font-size: 0.8rem; }
-        .timeline-company { color: var(--green-dim); font-size: 0.85rem; display: block; margin-bottom: 0.55rem; }
-        .timeline ul { list-style: none; }
-        .timeline ul li { position: relative; padding-left: 1.2rem; margin-bottom: 0.4rem; font-size: 0.85rem; }
-        .timeline ul li::before { content: '>'; position: absolute; left: 0; color: var(--green-dim); }
-        .timeline ul li b { color: var(--white); font-weight: 500; }
+        .card:hover { border-color: var(--green); background: var(--bg-card-hover); box-shadow: 0 0 15px rgba(0,255,65,0.05); }
 
-        .projects-featured { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }
-        .project-card {
-            display: flex; flex-direction: column; color: inherit;
-            background: var(--bg-card); border: 1px solid var(--border); border-radius: 6px;
-            padding: 1.2rem; transition: all 0.3s;
-        }
-        a.project-card:hover { border-color: var(--green); background: var(--bg-card-hover); box-shadow: 0 0 15px rgba(0,255,65,0.05); color: inherit; }
-        .project-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.5rem; }
-        .project-header h3 { color: var(--green); font-size: 0.95rem; font-weight: 500; }
-        .project-link { color: var(--text-dim); font-size: 1.1rem; }
-        .project-card p { font-size: 0.82rem; color: var(--text); margin-bottom: 0.8rem; }
-        .project-card .tags { margin-top: auto; }
+        .job { margin-bottom: 1.4rem; }
+        .job:last-child { margin-bottom: 0; }
+        .job-header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; }
+        .job-header h3 { color: var(--white); font-size: 1rem; font-weight: 500; }
+        .job-date { color: var(--text-dim); font-size: 0.8rem; }
+        .job-company { color: var(--green-dim); font-size: 0.85rem; display: block; margin-bottom: 0.55rem; }
+        .list { list-style: none; }
+        .list li { position: relative; padding-left: 1.2rem; margin-bottom: 0.4rem; font-size: 0.85rem; }
+        .list li::before { content: '>'; position: absolute; left: 0; color: var(--green-dim); }
+        .list li b { color: var(--white); font-weight: 500; }
+        .list ul { list-style: none; margin-top: 0.4rem; }
+        .list ul li::before { content: '–'; }
 
-        .edu-row {
+        .projects { display: grid; grid-template-columns: 1fr 1fr; gap: 1.4rem; }
+        .projects h3 { color: var(--green); font-size: 0.95rem; font-weight: 500; margin-bottom: 0.5rem; }
+        .projects p { font-size: 0.82rem; }
+
+        .skills { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.4rem; }
+        .skills h3 { color: var(--text-dim); font-size: 0.8rem; font-weight: 400; margin-bottom: 0.7rem; }
+        .tags { display: flex; flex-wrap: wrap; gap: 0.5rem; list-style: none; }
+        .tags li {
+            padding: 0.28rem 0.65rem; border: 1px solid var(--border); border-radius: 4px;
+            font-size: 0.8rem; color: var(--text); background: var(--bg-card); transition: all 0.2s;
+        }
+        .tags li:hover { border-color: var(--green); color: var(--green); }
+
+        .edu { list-style: none; }
+        .edu li {
             display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap;
             gap: 0.3rem 1rem; padding: 0.7rem 0.2rem; border-bottom: 1px solid rgba(255,255,255,0.05);
+            font-size: 0.85rem;
         }
-        .edu-row:last-child { border-bottom: none; }
-        .edu-row b { color: var(--white); font-weight: 500; font-size: 0.9rem; }
-        .edu-row .school { color: var(--green-dim); font-size: 0.83rem; }
-        .edu-row .date { color: var(--text-dim); font-size: 0.8rem; }
+        .edu li:last-child { border-bottom: none; }
+        .edu b { color: var(--white); font-weight: 500; font-size: 0.9rem; }
+        .edu .school { color: var(--green-dim); font-size: 0.83rem; }
+        .edu .date { color: var(--text-dim); font-size: 0.8rem; }
 
-        .languages { display: flex; flex-direction: column; gap: 0.4rem; max-width: 420px; }
-        .lang-item {
-            display: flex; justify-content: space-between; font-size: 0.85rem;
-            padding: 0.35rem 0; border-bottom: 1px solid var(--border);
-        }
-        .lang-level { color: var(--green-dim); font-size: 0.8rem; letter-spacing: 2px; }
-
-        .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.8rem; }
-        .contact-item {
-            display: flex; flex-direction: column; padding: 0.8rem;
-            border: 1px solid var(--border); border-radius: 6px; background: var(--bg-card);
-            color: var(--text); font-size: 0.82rem; transition: all 0.3s;
-        }
-        .contact-item:hover { border-color: var(--green); background: var(--bg-card-hover); color: var(--green); }
-        .contact-label { color: var(--text-dim); font-size: 0.7rem; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 0.2rem; }
-
-        footer { max-width: 820px; margin: 0 auto; padding: 2rem; text-align: center; border-top: 1px solid var(--border); }
-        .dim { color: var(--text-dim); font-size: 0.8rem; }
+        footer { max-width: 820px; margin: 0 auto; padding: 2rem; }
 
         .fade-in { opacity: 0; transform: translateY(15px); transition: opacity 0.6s ease-out, transform 0.6s ease-out; }
         .fade-in.visible { opacity: 1; transform: translateY(0); }
@@ -208,8 +165,7 @@
         @media (max-width: 640px) {
             h1 { font-size: 1.7rem; }
             .nav-links { gap: 0.7rem; } .nav-links a { font-size: 0.72rem; }
-            .stats { grid-template-columns: 1fr 1fr; gap: 0.8rem; }
-            .stack-grid, .pillars, .projects-featured { grid-template-columns: 1fr; }
+            .skills, .projects { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -219,242 +175,225 @@
     <nav class="nav">
         <span class="nav-logo">nahem<span class="blink">_</span></span>
         <div class="nav-links">
-            <a href="#about">about</a>
-            <a href="#stack">stack</a>
-            <a href="#services">services</a>
-            <a href="#experience">xp</a>
+            <a href="#summary">summary</a>
+            <a href="#experience">experience</a>
             <a href="#projects">projects</a>
-            <a href="#education">edu</a>
+            <a href="#skills">skills</a>
+            <a href="#education">education</a>
         </div>
     </nav>
 
-    <!-- HERO -->
-    <section id="about" class="section hero">
-        <p class="prompt fade-in">$ whoami</p>
+    <main>
+    <header class="section hero">
         <h1 class="fade-in">Nahem Seguias</h1>
-        <p class="role fade-in">AI &amp; Blockchain Engineer</p>
-        <p class="bio fade-in">
-            I solve problems and turn ideas into products by breaking them into small pieces
-            that I can plan, build, test, and iterate on quickly. Whatever I ship,
-            <b>privacy and security come by default</b>.
-        </p>
-        <p class="bio fade-in">
-            My experience spans 15+ years of engineering across AI, high-frequency trading,
-            stock exchanges, telecom, and blockchains.
-        </p>
-        <p class="bio fade-in">
-            Whether working alone or in a team, I take ownership and don't wait to be asked.
-            My old teammates can vouch for me, most of them are still friends.
-        </p>
-        <p class="bio fade-in">Based in Madrid 🇪🇸 · Remote · English &amp; Spanish</p>
+        <p class="role fade-in">Forward Deployed Engineer</p>
+        <p class="meta fade-in">Madrid, Spain · EU work authorization · open to hybrid or on-site work and travel</p>
         <div class="hero-links fade-in">
             <a href="mailto:nahemseguias@gmail.com">nahemseguias@gmail.com</a>
-            <a href="https://github.com/nseguias" target="_blank" rel="noopener">github.com/nseguias</a>
-            <a href="https://linkedin.com/in/nseguias" target="_blank" rel="noopener">linkedin.com/in/nseguias</a>
             <a href="tel:+34665780125">+34 665 780 125</a>
+            <a href="https://nahem.io" target="_blank" rel="noopener">nahem.io</a>
+            <a href="https://linkedin.com/in/nseguias" target="_blank" rel="noopener">linkedin.com/in/nseguias</a>
+            <a href="https://github.com/nseguias" target="_blank" rel="noopener">github.com/nseguias</a>
         </div>
+    </header>
+
+    <section id="summary" class="section">
+        <h2 class="fade-in">Summary</h2>
+        <p class="summary fade-in">
+            Engineer with 15+ years across production networks for a stock exchange (SIX) and a
+            high-frequency trading firm (Jump Trading), then blockchain and AI. I build AI agents on the
+            OpenAI, Anthropic and Gemini APIs, and run private AI on open-weight models for data that has
+            to stay in-house. I scope the problem with stakeholders, build it, deploy it and hand it over with
+            documentation.
+        </p>
     </section>
 
-    <!-- STATS -->
-    <section class="section" style="padding-top: 0.4rem; padding-bottom: 1rem;">
-        <div class="stats fade-in">
-            <div class="stat"><b>15+</b><span>Yrs Engineering</span></div>
-            <div class="stat"><b>6+</b><span>Yrs AI &amp; Web3</span></div>
-            <div class="stat"><b>100+</b><span>Contracts</span></div>
-            <div class="stat"><b>15+</b><span>Apps Shipped</span></div>
-        </div>
-    </section>
-
-    <!-- TECH STACK -->
-    <section id="stack" class="section">
-        <p class="prompt fade-in">$ ls ~/tech-stack/</p>
-        <div class="stack-grid fade-in">
-            <div class="stack-group">
-                <h3>// languages</h3>
-                <div class="tags">
-                    <span class="tag">Rust</span><span class="tag">Solidity</span>
-                    <span class="tag">TypeScript</span><span class="tag">Python</span><span class="tag">Bash</span>
-                </div>
-            </div>
-            <div class="stack-group">
-                <h3>// ai &amp; agents</h3>
-                <div class="tags">
-                    <span class="tag">Claude</span><span class="tag">Codex</span>
-                    <span class="tag">OpenCode</span><span class="tag">LangChain</span>
-                    <span class="tag">MCP</span><span class="tag">Multi-Agent Orchestration</span>
-                    <span class="tag">Evals</span><span class="tag">Private LLMs</span>
-                </div>
-            </div>
-            <div class="stack-group">
-                <h3>// blockchain</h3>
-                <div class="tags">
-                    <span class="tag">EVM</span>
-                    <span class="tag">Solana</span><span class="tag">Bitcoin</span>
-                    <span class="tag">DeFi</span><span class="tag">DEXs</span>
-                    <span class="tag">Vaults</span><span class="tag">Trading Bots</span>
-                    <span class="tag">Prediction Markets</span><span class="tag">RWA</span><span class="tag">MEV</span>
-                </div>
-            </div>
-            <div class="stack-group">
-                <h3>// tooling &amp; hardware</h3>
-                <div class="tags">
-                    <span class="tag">Claude Code</span><span class="tag">Docker</span>
-                    <span class="tag">llama.cpp</span><span class="tag">Next.js</span>
-                    <span class="tag">Anchor</span><span class="tag">Foundry</span>
-                    <span class="tag">Git</span><span class="tag">Embedded Hardware</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SERVICES / WHAT I DO -->
-    <section id="services" class="section">
-        <p class="prompt fade-in">$ cat services.txt</p>
-        <div class="pillars fade-in">
-            <div class="pillar">
-                <h3>Agentic Engineering</h3>
-                <p>I orchestrate multi-agent workflows (Claude Code, MCP) and review everything they produce. Robust beats clever.</p>
-            </div>
-            <div class="pillar">
-                <h3>AI Adoption Consulting</h3>
-                <p>I help companies bring AI into their business: picking the right models, automating workflows, and training teams to use it well.</p>
-            </div>
-            <div class="pillar">
-                <h3>Private AI &amp; Hardware</h3>
-                <p>I run self-hosted LLMs so sensitive data stays private, on infrastructure you control — and I build hardware too, like the Faraday signer.</p>
-            </div>
-            <div class="pillar">
-                <h3>Smart Contracts</h3>
-                <p>I design, build, and audit smart contracts across Cosmos, Ethereum, and Solana.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- EXPERIENCE -->
     <section id="experience" class="section">
-        <p class="prompt fade-in">$ cat experience.log</p>
-        <div class="timeline">
-            <div class="timeline-item fade-in">
-                <div class="timeline-header">
-                    <h3>AI Engineer &amp; Blockchain Developer</h3>
-                    <span class="timeline-date">2023 – Present</span>
-                </div>
-                <span class="timeline-company">Freelance · Remote</span>
-                <ul>
-                    <li>I build products and <b>solve problems using AI</b>, reviewing every line before it ships.</li>
-                    <li>I help companies <b>adopt AI as a consultant</b>: model selection, workflow automation, private LLM deployments, and team training.</li>
-                    <li>I build across the <b>DeFi stack</b>: DAOs, vaults, streaming payments, and trading tooling on Cosmos (Rust/CosmWasm); RWA tokenization on Ethereum; event ticketing on Solana.</li>
-                    <li>I <b>audit smart contracts</b> for teams across Cosmos, Ethereum, and Solana.</li>
-                    <li>I build <b>hardware</b> too: I designed and built Faraday, an air-gapped Solana hardware signer with Rust firmware.</li>
-                </ul>
+        <h2 class="fade-in">Experience</h2>
+
+        <article class="card job fade-in">
+            <div class="job-header">
+                <h3>Freelance AI Engineer</h3>
+                <span class="job-date">2025 – Present</span>
             </div>
-            <div class="timeline-item fade-in">
-                <div class="timeline-header">
-                    <h3>Smart Contracts Developer</h3>
-                    <span class="timeline-date">2022 – 2023</span>
-                </div>
-                <span class="timeline-company">Terraform Labs (Terra) · Remote</span>
-                <ul>
-                    <li>Built core protocol infrastructure in Rust &amp; CosmWasm: an automated task scheduler for conditional execution and a <b>prediction markets</b> platform.</li>
-                    <li>Owned the full lifecycle — design through deployment, working side by side with external security auditors.</li>
-                </ul>
+            <span class="job-company">Self-employed · Madrid</span>
+            <ul class="list">
+                <li><b>Xakamoto</b> (<a href="https://xakamoto.com" target="_blank" rel="noopener">xakamoto.com</a>): AI sales and support agent for a luxury bitcoin-hardware brand, live on the site in English and Spanish (TypeScript, Hono, Gemini 2.5 Flash, Google Cloud Run).
+                    <ul>
+                        <li>Cut median time to first response from 3.9 s to 1.6 s and cost per question by 12% (streaming, prompt caching, thinking off), measured on a fixed set of 20 test questions.</li>
+                        <li>Syncs its knowledge hourly from the store and blocks phishing links and seed phrases, covered by 150+ automated tests.</li>
+                    </ul>
+                </li>
+                <li><b>Luxury travel agency:</b> built an internal operations hub (Next.js, Supabase, Drizzle, Google OAuth, role-based access).</li>
+                <li><b>Thorodata:</b> built and launched a paid horse-racing analytics platform for 6 countries, replacing a legacy PHP site (Next.js, TypeScript, MariaDB, Stripe, Docker).
+                    <ul>
+                        <li>Cut homepage load time from over 100 s to under 1 s by redesigning the database indexes.</li>
+                        <li>Replaced manual data entry with Python parsers that turn race-program and results PDFs into structured data.</li>
+                    </ul>
+                </li>
+                <li><b>AI workshops:</b> ran AI adoption workshops and talks for non-technical audiences, including live demos of my own multi-agent system.</li>
+            </ul>
+        </article>
+
+        <article class="card job fade-in">
+            <div class="job-header">
+                <h3>Freelance Blockchain Engineer</h3>
+                <span class="job-date">2022 – Present</span>
             </div>
-            <div class="timeline-item fade-in">
-                <div class="timeline-header">
-                    <h3>System Engineer</h3>
-                    <span class="timeline-date">2018 – 2022</span>
-                </div>
-                <span class="timeline-company">SIX Swiss Stock Exchange · Zurich</span>
-                <ul>
-                    <li>Ran mission-critical infrastructure connecting banks, brokers, and exchanges at <b>99.99% uptime</b>.</li>
-                    <li>Led integration projects for trading systems.</li>
-                </ul>
+            <span class="job-company">Self-employed · Madrid</span>
+            <ul class="list">
+                <li><b>Proprietary trading firm:</b> built an automated liquidity-provision bot that earns yield by providing liquidity in tight price ranges; running unattended for 6+ months without incidents.</li>
+                <li><b>Clients:</b> Terraform Labs (Terra), Finathlon, Quasar, StreamWeave and Meteore; smart contracts and services on Bitcoin, Ethereum, Cosmos and Solana.</li>
+                <li><b>Systems built:</b> yield optimization and distribution, tokenized trading strategies, automated and arbitrage trading, an on-chain task scheduler, prediction markets, real-time streaming payments (<a href="https://streamweave.org" target="_blank" rel="noopener">StreamWeave</a>, live) and tokenization of luxury watches and cars, with a crowdfunding app.</li>
+            </ul>
+        </article>
+
+        <article class="card job fade-in">
+            <div class="job-header">
+                <h3>Systems Engineer</h3>
+                <span class="job-date">2018 – 2022</span>
             </div>
-            <div class="timeline-item fade-in">
-                <div class="timeline-header">
-                    <h3>NetOps Engineer</h3>
-                    <span class="timeline-date">2015 – 2017</span>
-                </div>
-                <span class="timeline-company">Jump Trading · London</span>
-                <ul>
-                    <li><b>Sub-microsecond</b> network optimization for one of the world's largest HFT firms — billions in daily volume.</li>
-                    <li>Built monitoring and automation for ultra-low-latency infrastructure.</li>
-                </ul>
+            <span class="job-company">SIX Group (BME, Spanish Stock Exchange) · Madrid</span>
+            <ul class="list">
+                <li>Designed, implemented and ran the stock exchange's network at 99.99% uptime.</li>
+                <li>Provisioned and supported market-access connectivity for member firms (proximity and co-location): dynamic routing, access lists, firewalls, SSL and IPsec VPNs and dedicated lines, coordinating with ISPs.</li>
+                <li>Led weekend production upgrade windows single-handedly, planning and executing configuration changes.</li>
+                <li>Worked on network integration between stock exchanges; troubleshot escalated issues and tested new equipment before it joined the network.</li>
+            </ul>
+        </article>
+
+        <article class="card job fade-in">
+            <div class="job-header">
+                <h3>Systems Engineer</h3>
+                <span class="job-date">2017 – 2018</span>
             </div>
-            <div class="timeline-item fade-in">
-                <div class="timeline-header">
-                    <h3>Network Engineer</h3>
-                    <span class="timeline-date">2017 – 2018</span>
-                </div>
-                <span class="timeline-company">SICE (ACS Group) · Madrid</span>
-                <ul>
-                    <li>Architected network infrastructure for smart-city traffic systems.</li>
-                </ul>
+            <span class="job-company">SICE (ACS Group) · Madrid</span>
+            <ul class="list">
+                <li>Designed and implemented networks for intelligent traffic systems and integrated them with existing platforms.</li>
+            </ul>
+        </article>
+
+        <article class="card job fade-in">
+            <div class="job-header">
+                <h3>Network Operations Engineer</h3>
+                <span class="job-date">2015 – 2017</span>
             </div>
-            <div class="timeline-item fade-in">
-                <div class="timeline-header">
-                    <h3>Support Engineer</h3>
-                    <span class="timeline-date">2013 – 2015</span>
-                </div>
-                <span class="timeline-company">Cambridge Broadband Networks · Cambridge</span>
-                <ul>
-                    <li>Designed wireless backhaul solutions for telecom clients worldwide.</li>
-                </ul>
+            <span class="job-company">Jump Trading · London</span>
+            <ul class="list">
+                <li>Ran the firm's ultra-low-latency trading network, including a hybrid network of radio-frequency (RF) and wired links.</li>
+                <li>Troubleshot complex infrastructure issues and tuned the network as markets changed.</li>
+                <li>Improved how the network handled very high transaction volumes in fractions of a second.</li>
+            </ul>
+        </article>
+
+        <article class="card job fade-in">
+            <div class="job-header">
+                <h3>Customer Support Engineer</h3>
+                <span class="job-date">2013 – 2015</span>
             </div>
-        </div>
+            <span class="job-company">Cambridge Broadband Networks · Cambridge</span>
+            <ul class="list">
+                <li>Deployed wireless backhaul networks on site for telecom operators in 5 countries.</li>
+                <li>Designed wireless solutions to connect remote areas; trained customer teams, ran product trials, and provided support and troubleshooting.</li>
+            </ul>
+        </article>
+
+        <article class="card job fade-in">
+            <div class="job-header">
+                <h3>Systems Engineer</h3>
+                <span class="job-date">2011 – 2012</span>
+            </div>
+            <span class="job-company">VC Medios · Caracas</span>
+            <ul class="list">
+                <li>Maintained the network infrastructure and TV broadcast equipment, supporting internal users and customers.</li>
+            </ul>
+        </article>
     </section>
 
-    <!-- PROJECTS -->
     <section id="projects" class="section">
-        <p class="prompt fade-in">$ ls ~/projects/</p>
-        <div class="projects-featured fade-in">
-            <a href="https://streamweave.org" target="_blank" rel="noopener" class="project-card">
-                <div class="project-header">
-                    <h3>StreamWeave</h3>
-                    <span class="project-link">&rarr;</span>
-                </div>
-                <p>Real-time crypto streaming payments platform. Money that flows by the second instead of arriving by the month.</p>
-                <div class="tags">
-                    <span class="tag sm">Rust</span><span class="tag sm">CosmWasm</span>
-                    <span class="tag sm">Streaming Payments</span><span class="tag sm">Next.js</span>
-                </div>
-            </a>
-            <a href="https://github.com/Faraday-signer/faraday" target="_blank" rel="noopener" class="project-card">
-                <div class="project-header">
-                    <h3>Faraday</h3>
-                    <span class="project-link">&rarr;</span>
-                </div>
-                <p>Air-gapped hardware signer for Solana, built from ~$35 of off-the-shelf parts. No WiFi, no Bluetooth — transactions travel by QR code, and keys live in RAM only.</p>
-                <div class="tags">
-                    <span class="tag sm">Solana</span><span class="tag sm">Rust</span>
-                    <span class="tag sm">Hardware</span><span class="tag sm">Air-Gapped</span>
-                </div>
-            </a>
+        <h2 class="fade-in">Selected Projects</h2>
+        <div class="projects fade-in">
+            <article class="card">
+                <h3>Faraday Signer</h3>
+                <p>(<a href="https://faraday.to" target="_blank" rel="noopener">faraday.to</a>, <a href="https://github.com/Faraday-signer/faraday" target="_blank" rel="noopener">GitHub</a>): winner of the La Familia (Spain) track at Colosseum's Solana Frontier hackathon. Open-source, air-gapped hardware wallet in pure Rust on an ESP32-S3 with a touchscreen; keys held only in RAM, QR-code air gap, about $35 in parts.</p>
+            </article>
+            <article class="card">
+                <h3>Self-hosted AI assistant</h3>
+                <p>Multi-agent system (Hermes) on my home server that routes each task to a frontier API model or a local open-weight model, with automatic fallback between providers. Handles my scheduling, bookings and daily AI briefings through Telegram.</p>
+            </article>
+            <article class="card">
+                <h3>Dark Factory</h3>
+                <p>(<a href="https://darkfactory.es" target="_blank" rel="noopener">darkfactory.es</a>): co-founded 3D printing business; built the website and the AI pipelines for design, sales, inventory and engineering.</p>
+            </article>
+            <article class="card">
+                <h3>Group bill-splitting app</h3>
+                <p>Mobile app that scans receipts with AI, turns them into line items and lets each person choose how to split; settles up with crypto or credit card.</p>
+            </article>
         </div>
     </section>
 
-    <!-- EDUCATION -->
+    <section id="skills" class="section">
+        <h2 class="fade-in">Skills</h2>
+        <div class="skills fade-in">
+            <div>
+                <h3>AI and LLMs</h3>
+                <ul class="tags">
+                    <li>Frontier model APIs (OpenAI, Anthropic Claude, Google Gemini)</li>
+                    <li>Private and local inference (vLLM, llama.cpp, Ollama, MLX)</li>
+                    <li>AI agents</li><li>Multi-agent orchestration</li><li>MCP</li><li>Tool calling</li>
+                    <li>RAG</li><li>Evals</li><li>Prompt engineering</li><li>LangChain</li>
+                    <li>Agentic coding (Claude Code, Codex)</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Languages</h3>
+                <ul class="tags">
+                    <li>Rust</li><li>Python</li><li>TypeScript</li><li>Bash</li><li>Solidity</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Cloud and infrastructure</h3>
+                <ul class="tags">
+                    <li>Google Cloud (Cloud Run)</li><li>Docker</li><li>Kubernetes</li><li>Linux</li><li>CI/CD</li><li>Git</li>
+                    <li>PostgreSQL (Supabase)</li><li>MariaDB</li><li>Vercel</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Web and mobile</h3>
+                <ul class="tags">
+                    <li>Next.js</li><li>React</li><li>React Native (Expo)</li><li>Node.js</li><li>Hono</li><li>REST APIs</li><li>OAuth</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Networking and security</h3>
+                <ul class="tags">
+                    <li>Network design and operations</li><li>Dynamic routing</li><li>Access lists</li><li>Firewalls</li>
+                    <li>SSL and IPsec VPNs</li><li>Low-latency and hybrid RF/wired networks</li>
+                </ul>
+            </div>
+            <div>
+                <h3>Blockchain</h3>
+                <ul class="tags">
+                    <li>Bitcoin</li><li>Ethereum</li><li>CosmWasm</li><li>Solana</li><li>Smart contracts</li><li>DeFi</li>
+                    <li>Real-world asset tokenization</li><li>Multisig</li><li>Hardware wallets</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
     <section id="education" class="section">
-        <p class="prompt fade-in">$ cat education.md</p>
-        <div class="fade-in">
-            <div class="edu-row">
-                <div><b>MSc AI for Financial Markets</b> <span class="school">— Madrid Stock Exchange (BME)</span></div>
-                <span class="date">2021</span>
-            </div>
-            <div class="edu-row">
-                <div><b>MSc Telecommunication Engineering</b> <span class="school">— UCAB · honours, top 5%</span></div>
-                <span class="date">2011</span>
-            </div>
-            <div class="edu-row">
-                <div><b>Server Administration</b> <span class="school">— 360 GSP College, London · CCNA, MCSA, VMware</span></div>
-                <span class="date">2014</span>
-            </div>
-        </div>
+        <h2 class="fade-in">Education and Languages</h2>
+        <ul class="edu fade-in">
+            <li><div><b>MSc, Artificial Intelligence for Financial Markets</b> <span class="school">— Instituto BME, Madrid</span></div><span class="date">2021</span></li>
+            <li><div><b>MSc, Telecommunications Engineering</b> <span class="school">— Universidad Católica Andrés Bello (UCAB), Caracas</span></div><span class="date">2011</span></li>
+            <li><div><b>Server Administration (CCNA, MCSA, VMware)</b> <span class="school">— 360 GSP College, London</span></div><span class="date">2014</span></li>
+            <li><div><b>English language studies</b> <span class="school">— United Kingdom</span></div><span class="date">2012 – 2013</span></li>
+            <li><div><b>Languages:</b> Spanish (native), English (full professional)</div></li>
+        </ul>
     </section>
+    </main>
 
-    <footer>
-        <p class="dim">$ echo "Built with AI agents. Every line reviewed by a human (me)."</p>
-    </footer>
+    <footer></footer>
 
     <script>
         const observer = new IntersectionObserver((entries) => {
